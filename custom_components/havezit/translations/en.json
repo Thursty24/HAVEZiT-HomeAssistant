@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to HAVEZiT",
+        "description": "In HAVEZiT, the Owner opens Settings → Home Assistant and creates a connection key. Paste it here with your HAVEZiT address.",
+        "data": { "url": "HAVEZiT address", "key": "Connection key" },
+        "data_description": {
+          "url": "As shown in your browser, for example http://192.168.1.20:9200",
+          "key": "Starts with hz_ha_. It can only read the meal plan and household counts."
+        }
+      },
+      "reauth_confirm": {
+        "title": "New HAVEZiT connection key",
+        "description": "HAVEZiT refused the key. It may have been replaced or disconnected. Create a new one in HAVEZiT Settings → Home Assistant.",
+        "data": { "key": "Connection key" }
+      }
+    },
+    "error": {
+      "cannot_connect": "HAVEZiT could not be reached. Check the address and that Home Assistant is on the same network.",
+      "invalid_auth": "HAVEZiT refused this connection key. Create a new one in Settings → Home Assistant.",
+      "unknown": "Something went wrong. Try again."
+    },
+    "abort": {
+      "already_configured": "This HAVEZiT is already connected.",
+      "reauth_successful": "The new key works. HAVEZiT is connected again."
+    }
+  },
+  "entity": {
+    "calendar": { "meals": { "name": "Meals" } },
+    "sensor": {
+      "todays_dinner": { "name": "Today's dinner" },
+      "next_meal": { "name": "Next meal" },
+      "shopping_items": { "name": "Shopping list items" },
+      "running_low": { "name": "Running low" },
+      "out_of_stock": { "name": "Out of stock" },
+      "expiring_soon": { "name": "Expiring soon" }
+    }
+  }
+}
