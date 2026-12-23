@@ -34,7 +34,8 @@
       "shopping_items": { "name": "Shopping list items" },
       "running_low": { "name": "Running low" },
       "out_of_stock": { "name": "Out of stock" },
-      "expiring_soon": { "name": "Expiring soon" }
+      "expiring_soon": { "name": "Expiring soon" },
+      "items_at_home": { "name": "Items at home" }
     }
   }
 }

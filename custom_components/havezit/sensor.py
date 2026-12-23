@@ -25,6 +25,8 @@ COUNTS = [
     CountDescription(key="running_low", translation_key="running_low", field="runningLow", icon="mdi:package-down"),
     CountDescription(key="out_of_stock", translation_key="out_of_stock", field="outOfStock", icon="mdi:package-variant-remove"),
     CountDescription(key="expiring_soon", translation_key="expiring_soon", field="expiringSoon", icon="mdi:calendar-alert"),
+    # Needs HAVEZiT 1.1.0 or newer; older servers leave it unknown.
+    CountDescription(key="items_at_home", translation_key="items_at_home", field="itemsAtHome", icon="mdi:home-variant"),
 ]
 
 

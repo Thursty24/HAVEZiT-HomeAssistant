@@ -15,6 +15,7 @@ server on your network, with no cloud service in between.
 | `sensor.havezit_running_low` | Products running low. |
 | `sensor.havezit_out_of_stock` | Products out of stock. |
 | `sensor.havezit_expiring_soon` | Products with something expiring soon. |
+| `sensor.havezit_items_at_home` | Things on the shelves, as on HAVEZiT's Home screen (needs HAVEZiT 1.1.0 or newer). |
 
 Home Assistant checks HAVEZiT every 5 minutes. If HAVEZiT is offline, the entities show as
 unavailable and come back on their own.

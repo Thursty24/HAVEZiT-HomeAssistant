@@ -25,7 +25,7 @@ def summary(today="2026-12-22"):
             {"id": "b", "name": "Chicken curry", "mealType": "dinner", "date": today, "startTime": "18:30", "endTime": "19:30", "durationMinutes": None, "status": "planned"},
             {"id": "c", "name": "Braai", "mealType": "lunch", "date": "2026-12-23", "startTime": None, "endTime": None, "durationMinutes": None, "status": "planned"},
         ],
-        "counts": {"shoppingItems": 7, "runningLow": 2, "outOfStock": 1, "expiringSoon": 3},
+        "counts": {"shoppingItems": 7, "runningLow": 2, "outOfStock": 1, "expiringSoon": 3, "itemsAtHome": 42},
     }
 
 
@@ -69,6 +69,7 @@ async def test_entities_show_dinner_next_meal_counts_and_calendar(hass: HomeAssi
     assert hass.states.get("sensor.havezit_running_low").state == "2"
     assert hass.states.get("sensor.havezit_out_of_stock").state == "1"
     assert hass.states.get("sensor.havezit_expiring_soon").state == "3"
+    assert hass.states.get("sensor.havezit_items_at_home").state == "42"
 
     calendar = hass.states.get("calendar.havezit_meals")
     # An untimed meal is an all-day event, so it is the calendar's current event all day.
